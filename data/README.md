@@ -1,6 +1,6 @@
 ### Data sources
 - Price Paid Data yearly (2023) - https://www.gov.uk/government/statistical-data-sets/price-paid-data-yearly-file
-- House Price Statistics (2023) - https://landregistry.data.gov.uk/app/ukhpi/browse?from=2023-01-01&location=http%3A%2F%2Flandregistry.data.gov.uk%2Fid%2Fregion%2Funited-kingdom&to=2023-12-01&lang=en
+- House Price Statistics (2023) - https://landregistry.data.gov.uk/qonsole
 - Census 2021:
 	- RM048 - Highest level of qualification by economic activity status - https://www.nomisweb.co.uk/datasets/c2021rm048
 	- TS007A - Age by five-year age bands - https://www.nomisweb.co.uk/datasets/c2021ts007a
