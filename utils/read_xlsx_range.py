@@ -54,6 +54,9 @@ def read_xlsx_range(file, sheet_name, corner_1, corner_2):
     columns = []
     for i, h in enumerate(header):
         name = str(h).strip() if h is not None and str(h).strip() else f"Unnamed_{i + 1}"
-        columns.append(name)
+        if name in columns:
+            columns.append(f"{name}1")
+        else:
+            columns.append(name)
 
     return pd.DataFrame(data, columns=columns).infer_objects()
