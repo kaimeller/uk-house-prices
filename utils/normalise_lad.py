@@ -1,6 +1,8 @@
 import re
 
 def normalise_lad(name):
+    if name[-3:] == " UA":
+        name = name[:-3]
     name = name.strip().lower()
     name = name.replace("&", "and")
     # "bristol, city of" -> "city of bristol"
